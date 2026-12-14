@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias - Melanie Priscila</title>
+    <style>
+        /* Estilo oscuro moderno en Rojo y Negro */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0b0d;
+            color: #f1f1f1;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #000000 0%, #3b0000 60%, #8a0303 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            border-bottom: 3px solid #e50914;
+            box-shadow: 0 4px 20px rgba(229, 9, 20, 0.25);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            color: #ff9999;
+            font-size: 1.05rem;
+            letter-spacing: 1px;
+        }
+
+        main {
+            max-width: 850px;
+            width: 100%;
+            margin: 2.5rem auto;
+            padding: 0 1.2rem;
+            display: grid;
+            grid-template-columns: 1fr; /* Una sola columna: un bloque debajo del otro */
+            gap: 2rem;
+            flex: 1;
+        }
+
+        .module-card {
+            background-color: #141417;
+            border-radius: 12px;
+            padding: 1.8rem;
+            border: 1px solid #2b2b30;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+            display: flex;
+            flex-direction: column;
+            transition: border-color 0.3s ease;
+        }
+
+        .module-card:hover {
+            border-color: #e50914;
+        }
+
+        .module-card h2 {
+            border-left: 5px solid #e50914;
+            padding-left: 0.8rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+            font-size: 1.4rem;
+            letter-spacing: 0.5px;
+        }
+
+        .implementa h2 {
+            border-left-color: #990000;
+        }
+
+        .practice-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .practice-item {
+            margin-bottom: 0.85rem;
+        }
+
+        .practice-item a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-decoration: none;
+            background-color: #1d1d22;
+            color: #e4e4e7;
+            padding: 0.9rem 1.1rem;
+            border-radius: 8px;
+            border: 1px solid #2e2e36;
+            transition: all 0.25s ease;
+        }
+
+        .practice-item a:hover {
+            background-color: #261214;
+            border-color: #e50914;
+            color: #ffffff;
+            transform: translateX(6px);
+            box-shadow: 0 4px 12px rgba(229, 9, 20, 0.25);
+        }
+
+        .badge {
+            background-color: #e50914;
+            color: #ffffff;
+            font-size: 0.78rem;
+            padding: 0.3rem 0.75rem;
+            border-radius: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s ease;
+        }
+
+        .practice-item a:hover .badge {
+            background-color: #ff1e27;
+        }
+
+        /* Estilo para la sección pendiente */
+        .pending-box {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1a1a1f;
+            border: 2px dashed #661014;
+            border-radius: 10px;
+            padding: 2.5rem;
+            color: #ff6b6b;
+            font-weight: bold;
+            font-size: 1.15rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #050505;
+            color: #a1a1aa;
+            text-align: center;
+            padding: 1.2rem;
+            margin-top: auto;
+            border-top: 2px solid #8a0303;
+            font-size: 0.95rem;
+        }
+
+        footer strong {
+            color: #e50914;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Portafolio de Evidencias</h1>
+    <p>Desarrollo de Aplicaciones Web</p>
+</header>
+
+<main>
+    <!-- BLOQUE 1: CONSTRUYE APLICACIONES WEB -->
+    <section class="module-card construye">
+        <h2>Construye Aplicaciones Web</h2>
+        <ul class="practice-list">
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica1/" target="_blank">
+                    <span>Práctica 1: Uso de Header</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica2/" target="_blank">
+                    <span>Práctica 2: Mi página rojo con estilo</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica3/" target="_blank">
+                    <span>Práctica 3: Manejo de Estilo de Página</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica4/" target="_blank">
+                    <span>Práctica 4: Manejo Estilos Externos</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica5/" target="_blank">
+                    <span>Práctica 5: Mi Sitio Web</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica6/" target="_blank">
+                    <span>Práctica 6: Posicionamiento Flotante</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica7/" target="_blank">
+                    <span>Práctica 7: Nuevo engaño en Facebook</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica8/" target="_blank">
+                    <span>Práctica 8: Listas Desordenadas</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica9/" target="_blank">
+                    <span>Práctica 9: Menú de Opciones</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+            <li class="practice-item">
+                <a href="https://melxxskt.github.io/practica10/" target="_blank">
+                    <span>Práctica 10: Agencia de Viajes</span>
+                    <span class="badge">Ver</span>
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <!-- BLOQUE 2: IMPLEMENTA APLICACIONES WEB -->
+    <section class="module-card implementa">
+        <h2>Implementa Aplicaciones Web</h2>
+        <div class="pending-box">
+            Pendiente
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p><strong>Rodríguez Salazar Melanie Priscila</strong> | Grupo: <strong>5CPM</strong></p>
+</footer>
+
+</body>
+</html>
